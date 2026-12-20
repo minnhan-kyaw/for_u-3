@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A birthday love letter for Lil Kham.">
+  <!-- CUSTOMIZE: Replace Lil Kham with her name if needed -->
+  <title>A Letter for Lil Kham</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="letter">
+  <!--
+    CUSTOMIZE:
+    - Replace Lil Kham with her name if needed.
+    - CUSTOMIZE: Replace the love letter greeting, paragraphs, and signature below.
+    - Keep the class "letter-paragraph" on each paragraph for the reveal animation.
+  -->
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="Go to welcome page">
+        <span class="brand-mark" aria-hidden="true">❤</span>
+        <span>For <span data-her-name>Lil Kham</span></span>
+      </a>
+
+      <div class="nav-right">
+        <nav aria-label="Main navigation">
+          <ul class="nav-links">
+            <li><a href="index.html">Welcome</a></li>
+            <li><a href="memories.html">Memories</a></li>
+            <li><a href="letter.html" class="active" aria-current="page">Love Letter</a></li>
+            <li><a href="surprise.html">Birthday Surprise</a></li>
+          </ul>
+        </nav>
+
+        <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" aria-label="Play our song">
+          <span class="music-icon" id="musicIcon" aria-hidden="true">♪</span>
+          <span id="musicLabel">Play Our Song</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Chapter 2</span>
+        <h1>A Little Letter for You</h1>
+        <p>There’s something I’ve been wanting to say... tap the envelope to open it.</p>
+      </div>
+
+      <div class="letter-scene">
+        <!-- Envelope (click to open) -->
+        <div class="envelope-wrap">
+          <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-controls="letterPanel" aria-label="Open the love letter">
+            <div class="envelope-back"></div>
+            <div class="letter-paper-peek" aria-hidden="true">
+              <div class="peek-lines">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-seal" aria-hidden="true">❤</div>
+          </button>
+          <p class="envelope-hint" id="envelopeHint">Click the envelope to open your letter</p>
+          <div class="center-actions" style="margin-top:1rem;">
+            <button class="btn btn-secondary" id="openLetterBtn" type="button">Open the letter</button>
+          </div>
+        </div>
+
+        <!-- Letter content -->
+        <!-- CUSTOMIZE: Replace the love letter text below with your own words -->
+        <article class="letter-panel" id="letterPanel" aria-label="Birthday love letter">
+          <p class="letter-date">On your birthday</p>
+
+          <p class="letter-greeting">Happy Birthday Khamm</p>
+
+          <p class="letter-paragraph">
+            I hope ur special day is filled with happiness, love, and beautiful memories. Don’t regret or feel sad about the moments u can never get back.I wish u all the best in everything u do. May u always have reasons to smile and may all ur dreams come true. You deserve all the happiness in the world. Stay happy and keep being the wonderful person u are. 🫶🏻
+          </p>
+
+          <p class="letter-paragraph">
+            Life always treats u kindly and brings u endless happiness. May every little thing you’ve been wishing for come true. I hope u keep smiling every day because ur smile is one of the most beautiful things I have ever seen.😭
+          </p>
+
+          <p class="letter-paragraph">
+            I’m really glad that I got to know you😭
+          </p>
+
+          <p class="letter-paragraph">
+            You’re everything I’ve ever dreamed of and more than I could ever ask for
+          </p>
+          </div>
+        </article>
+
+        <div class="center-actions">
+          <a class="btn btn-primary" href="surprise.html">One Last Surprise &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <p>Made with <span class="footer-heart" aria-hidden="true">❤</span> for your birthday</p>
+  </footer>
+
+  <!-- Persistent music -->
+  <audio id="bgMusic" preload="auto" loop>
+    <source src="assets/music/our-song.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
